@@ -1,0 +1,41 @@
+   ls
+   pwd
+   ls
+   ls -l
+   df -h
+   cd /var/log
+   ls
+   cat auth.log 
+   more auth.log 
+   tail -20f auth.log 
+   head -20 auth.log 
+   mkdir sandeep
+   ls
+   cd sandeep/
+   touch file1
+   vi file1 
+   ls
+   cat file1 
+   cd tmp
+   cd
+   cd /var/log
+   ls
+   cd temp
+   clear
+   ls
+   cat auth.log 
+   cat auth.log | grep error
+   cat auth.log | grep Warning
+   cat auth.log | grep New
+   cat auth.log | grep Connection
+   cat auth.log | grep closed
+   cat auth.log | grep error
+   ls
+   hostname
+   hostname -i
+   curl
+   cd
+   cd tmp/
+   hostname -i
+   curl ifconfig.me
+   history
